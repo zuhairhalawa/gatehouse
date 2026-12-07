@@ -15,6 +15,31 @@
       "url": "https://gatehouse-demos.github.io/lantern-fixed/lantern_tours",
       "name": "Lantern Quay Tours, fixed (demo)",
       "source": "Gatehouse demo site"
+    },
+    {
+      "url": "https://agent.28usc1782.com/get_my_discovery",
+      "name": "Get My Discovery",
+      "source": "submitted by the operator (team Banksy Ai)"
+    },
+    {
+      "url": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+      "name": "Estate & Elder Law Attorney Directory",
+      "source": "submitted by the operator (team Banksy Ai)"
+    },
+    {
+      "url": "https://lex.banksyai.com/lex_ny_research",
+      "name": "Lex.NY",
+      "source": "submitted by the operator (team Banksy Ai)"
+    },
+    {
+      "url": "https://img.banksyai.com/image_maker",
+      "name": "Banksy AI Image Maker",
+      "source": "submitted by the operator (team Banksy Ai)"
+    },
+    {
+      "url": "https://agents.banksyai.com/agent_hub",
+      "name": "Banksy AI Agent Hub",
+      "source": "submitted by the operator (team Banksy Ai)"
     }
   ]
 }
